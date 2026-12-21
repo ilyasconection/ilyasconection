@@ -1,4 +1,4 @@
-<img src="assets/rubik.webp" align="right" width="230" alt="">
+<img src="assets/rubik.webp" align="right" width="210" alt="">
 
 <p><img src="assets/title.svg" height="64" alt="Paid ads, data and AI automation."></p>
 
