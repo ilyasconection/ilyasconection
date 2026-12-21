@@ -1,5 +1,3 @@
-<img src="assets/portrait.webp" align="right" width="260" alt="">
-
 <p><img src="assets/title.svg" height="64" alt="Paid ads, data and AI automation."></p>
 
 I'm a digital and performance marketer. I run paid ad campaigns, and I build the tracking, reporting and AI tools around them so the routine work runs on its own.
