@@ -1,6 +1,6 @@
-<img src="assets/robot.webp" align="right" width="210" alt="">
+<img src="assets/portrait.webp" align="right" width="260" alt="">
 
-### Hi, I'm Alias 👋
+### Hi, I'm Alias
 
 Digital & performance marketer. I like making AI and automation do the boring parts of marketing.
 
