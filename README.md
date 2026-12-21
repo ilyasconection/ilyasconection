@@ -1,36 +1,40 @@
-### Hi, I'm Alias Saputra
-
-**Digital & Performance Marketer** applying AI, machine learning, and automation to marketing growth.
+<img src="assets/banner.webp" width="100%" alt="Alias Saputra, Digital &amp; Performance Marketer. AI, machine learning &amp; automation for marketing growth.">
 
 I build the systems behind the campaigns: ad accounts that report on themselves, content pipelines that run on schedule, and AI agents that handle the repetitive work so the team can focus on strategy.
 
-- **Performance marketing**: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, budget pacing, conversion tracking
-- **Marketing analytics**: GA4, Search Console, BigQuery, attribution, automated reporting
+- **Performance marketing**: paid search and paid social, budget pacing, conversion tracking
+- **Marketing analytics**: attribution, automated reporting, data warehousing
 - **AI & automation**: LLM agents, content workflows, lead qualification, CRM automation
 - **Content & SEO**: technical SEO, multilingual content, video at scale
 
 <p>
-<img src="https://img.shields.io/badge/Google_Ads-1f2328?style=flat-square&logo=googleads&logoColor=white" alt="Google Ads">
-<img src="https://img.shields.io/badge/Meta_Ads-1f2328?style=flat-square&logo=meta&logoColor=white" alt="Meta Ads">
-<img src="https://img.shields.io/badge/TikTok_Ads-1f2328?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok Ads">
-<img src="https://img.shields.io/badge/GA4-1f2328?style=flat-square&logo=googleanalytics&logoColor=white" alt="GA4">
-<img src="https://img.shields.io/badge/Search_Console-1f2328?style=flat-square&logo=googlesearchconsole&logoColor=white" alt="Search Console">
-<img src="https://img.shields.io/badge/BigQuery-1f2328?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery">
-<img src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/SQL-1f2328?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
-<img src="https://img.shields.io/badge/Claude-1f2328?style=flat-square&logo=claude&logoColor=white" alt="Claude">
-<img src="https://img.shields.io/badge/Docker-1f2328?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Cloudflare-1f2328?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
-<img src="https://img.shields.io/badge/WordPress-1f2328?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
+<img src="assets/label-ads.svg" height="34" alt="Advertising:">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/google-ads.svg"><img src="assets/light/google-ads.svg" height="34" alt="Google Ads"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/meta-ads.svg"><img src="assets/light/meta-ads.svg" height="34" alt="Meta Ads"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tiktok-ads.svg"><img src="assets/light/tiktok-ads.svg" height="34" alt="TikTok Ads"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/linkedin-ads.svg"><img src="assets/light/linkedin-ads.svg" height="34" alt="LinkedIn Ads"></picture><br>
+<img src="assets/label-data.svg" height="34" alt="Analytics &amp; Data:">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/google-analytics.svg"><img src="assets/light/google-analytics.svg" height="34" alt="Google Analytics 4"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/search-console.svg"><img src="assets/light/search-console.svg" height="34" alt="Search Console"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/tag-manager.svg"><img src="assets/light/tag-manager.svg" height="34" alt="Tag Manager"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/bigquery.svg"><img src="assets/light/bigquery.svg" height="34" alt="BigQuery"></picture><br>
+<img src="assets/label-ai.svg" height="34" alt="AI &amp; Automation:">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/claude.svg"><img src="assets/light/claude.svg" height="34" alt="Claude"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/python.svg"><img src="assets/light/python.svg" height="34" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/postgresql.svg"><img src="assets/light/postgresql.svg" height="34" alt="PostgreSQL"></picture><br>
+<img src="assets/label-web.svg" height="34" alt="Web &amp; Infra:">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/wordpress.svg"><img src="assets/light/wordpress.svg" height="34" alt="WordPress"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/cloudflare.svg"><img src="assets/light/cloudflare.svg" height="34" alt="Cloudflare"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/docker.svg"><img src="assets/light/docker.svg" height="34" alt="Docker"></picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ilyasconection&disable_animations=true&hide_border=true&background=00000000&ring=8b949e&fire=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=6e7681&stroke=30363d">
-  <img src="https://streak-stats.demolab.com?user=ilyasconection&disable_animations=true&hide_border=true&background=00000000&ring=1f2328&fire=1f2328&currStreakLabel=1f2328&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=818b98&stroke=d1d9e0" alt="GitHub contribution streak" height="150">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=ilyasconection&disable_animations=true&hide_border=true&background=00000000&ring=3fb950&fire=3fb950&currStreakLabel=e6edf3&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=e6edf3&dates=6e7681&stroke=30363d">
+  <img src="https://streak-stats.demolab.com?user=ilyasconection&disable_animations=true&hide_border=true&background=00000000&ring=1a7f37&fire=1a7f37&currStreakLabel=1f2328&sideLabels=59636e&currStreakNum=1f2328&sideNums=1f2328&dates=818b98&stroke=d1d9e0" alt="GitHub contribution streak" height="150">
 </picture>
 
 <p>
-<a href="https://techupsider.com"><img src="https://img.shields.io/badge/techupsider.com-1f2328?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://www.linkedin.com/in/aliyas-saputra"><img src="https://img.shields.io/badge/LinkedIn-1f2328?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg==" alt="LinkedIn"></a>
-<a href="https://www.instagram.com/tech.upsider"><img src="https://img.shields.io/badge/Instagram-1f2328?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://techupsider.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/web.svg"><img src="assets/light/web.svg" height="34" alt="techupsider.com"></picture></a>
+<a href="https://www.linkedin.com/in/aliyas-saputra"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/linkedin.svg"><img src="assets/light/linkedin.svg" height="34" alt="LinkedIn"></picture></a>
+<a href="https://www.instagram.com/tech.upsider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/instagram.svg"><img src="assets/light/instagram.svg" height="34" alt="Instagram"></picture></a>
 </p>
