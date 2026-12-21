@@ -1,4 +1,8 @@
-<img src="assets/banner.webp" width="100%" alt="Alias Saputra, Digital &amp; Performance Marketer. AI, machine learning &amp; automation for marketing growth.">
+<img src="assets/robot.webp" align="right" width="210" alt="">
+
+### Hi, I'm Alias 👋
+
+Digital & performance marketer. I like making AI and automation do the boring parts of marketing.
 
 I build the systems behind the campaigns: ad accounts that report on themselves, content pipelines that run on schedule, and AI agents that handle the repetitive work so the team can focus on strategy.
 
